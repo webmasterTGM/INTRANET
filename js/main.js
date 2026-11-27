@@ -565,7 +565,7 @@ function openUrl(url) {
 }
 
 function deleteDocument(taskId, docId) {
-  confirmBox('Opravdu chcete odebrat tento dokument? Proces je nevratný.').then(result => {
+  confirmBox('Opravdu chcete odebrat tento dokument? Pokud byl dokument podepsán, existují podpisy budou zneplatněny. Proces je nevratný.').then(result => {
     if(result) {
       doDeleteDocument(taskId, docId);
     }
