@@ -1269,6 +1269,7 @@ iframe {
    display: flex;
    align-items: flex-start;
    gap: 14px;
+   margin-top: 10px;
    padding: 20px 24px;
    background: #fff7f7;
    border: 1px solid #f5d0d0;
