@@ -1160,3 +1160,107 @@ iframe {
    color: #64748b;
    font-size: 12px;
  }
+
+ /* folder browser */
+ #folder-browser * { box-sizing: border-box; }
+ body#folder-browser {
+   box-sizing: border-box;
+   font-family: Arial, sans-serif;
+   margin: 0;
+   padding: 20px;
+   color: #333;
+   background: white;
+   font-size: 14px;
+ }
+ 
+ #folder-browser .toolbar {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 12px;
+   margin-bottom: 18px;
+ }
+ 
+ #folder-browser .breadcrumbs {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   flex-wrap: wrap;
+ }
+ 
+ #folder-browser .breadcrumbs button {
+   border: none;
+   background: none;
+   color: #c0392b;
+   cursor: pointer;
+   padding: 4px;
+   font-size: 14px;
+ }
+ 
+ #folder-browser #search {
+   width: 220px;
+   max-width: 45%;
+   padding: 9px;
+   border: 1px solid #ddd;
+   border-radius: 6px;
+ }
+ 
+ #folder-browser table {
+   width: 100%;
+   border-collapse: collapse;
+ }
+ 
+ #folder-browser th {
+   text-align: left;
+   padding: 12px;
+   color: #c0392b;
+   font-size: 12px;
+   border-bottom: 2px solid #ddd;
+ }
+ 
+ #folder-browser td {
+   padding: 12px;
+   border-bottom: 1px solid #eee;
+ }
+ 
+ #folder-browser tr.item {
+   cursor: pointer;
+ }
+ 
+ #folder-browser tr.item:hover {
+   background: #f5f5f5;
+ }
+ 
+ #folder-browser .file-name {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+ }
+ 
+ #folder-browser .file-name a {
+   color: inherit;
+   text-decoration: none;
+   overflow-wrap: anywhere;
+ }
+ 
+ #folder-browser .file-name a:hover {
+   text-decoration: underline;
+ }
+ 
+ #folder-browser .icon { font-size: 20px; }
+ 
+ #folder-browser .date {
+   color: #777;
+   white-space: nowrap;
+ }
+ 
+ #folder-browser .empty {
+   text-align: center;
+   padding: 30px;
+   color: #888;
+ }
+ 
+ @media (max-width: 600px) {
+   #folder-browser .toolbar { align-items: stretch; flex-direction: column; }
+   #folder-browser #search { width: 100%; max-width: 100%; }
+ }
